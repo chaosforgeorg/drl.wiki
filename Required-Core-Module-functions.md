@@ -1,8 +1,7 @@
-MODULE.first_text
-MODULE.logo_text
-MODULE.quit_message
-MODULE.random_name
-
+MODULE.GetRandomName
+MODULE.GetFirstText
+MODULE.GetLogoText
+MODULE.GetQuitMessage
 MODULE.GetDisassembleId
 MODULE.GetShortResultId
 MODULE.GetResultId
