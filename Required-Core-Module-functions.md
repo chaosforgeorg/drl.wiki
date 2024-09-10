@@ -1,0 +1,9 @@
+MODULE.first_text
+MODULE.logo_text
+MODULE.quit_message
+MODULE.random_name
+
+MODULE.GetDisassembleId
+MODULE.GetShortResultId
+MODULE.GetResultId
+MODULE.GetResultDescription
