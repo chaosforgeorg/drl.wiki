@@ -6,3 +6,7 @@ MODULE.GetDisassembleId
 MODULE.GetShortResultId
 MODULE.GetResultId
 MODULE.GetResultDescription
+
+MODULE.RunPrintMortem
+MODULE.RunAwardMedals
+MODULE.RunRegisterAwards
