@@ -8,5 +8,4 @@ MODULE.GetResultId
 MODULE.GetResultDescription
 
 MODULE.RunPrintMortem
-MODULE.RunAwardMedals
-MODULE.RunRegisterAwards
+MODULE.RunAwards
